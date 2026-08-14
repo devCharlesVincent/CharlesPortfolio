@@ -1,0 +1,21 @@
+---
+title: "From Figma to Accessible React Native, Without Losing the Design"
+excerpt: "What actually changes when a Figma frame becomes a real, screen-reader-friendly React Native screen — and how to keep design and engineering in sync."
+date: "2026-05-10"
+category: "Frontend"
+cover: "/blog/figma-to-rn.svg"
+---
+
+Translating Figma into React Native during my internship taught me that the gap between "looks right" and "works right" is almost entirely about the things a static frame can't show you: focus order, touch target size, and how the layout survives a font-scale change.
+
+## Three habits that closed the gap
+
+- **Name layers the way you'll name components.** A Figma frame called `CardPrimary/Default` maps cleanly to `<PrimaryCard variant="default" />` — inconsistent naming is where design and code quietly drift apart.
+- **Check contrast against the real palette, not the mockup lighting.** Design tools render colors optimistically; I re-checked every accent-on-dark combination against WCAG AA before shipping.
+- **Treat accessibility props as part of the spec, not a follow-up pass.** `accessibilityLabel`, `accessibilityRole`, and minimum 44×44 touch targets went in during the first implementation, not bolted on later.
+
+## Why this mattered
+
+The HRIS I worked on is used daily by non-technical HR staff — some on older Android devices with larger system font sizes. A layout that only worked at the default font scale would have failed a meaningful slice of real users on day one.
+
+Good frontend engineering, in the end, is mostly about taking those constraints seriously before they become bugs.

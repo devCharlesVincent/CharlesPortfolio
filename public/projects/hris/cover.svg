@@ -1,0 +1,25 @@
+<svg width="800" height="600" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%" gradientTransform="rotate(150)">
+      <stop offset="0%" stop-color="#050505" />
+      <stop offset="45%" stop-color="#111027" />
+      <stop offset="75%" stop-color="#1c1030" />
+      <stop offset="100%" stop-color="#0a0a12" />
+    </linearGradient>
+    <radialGradient id="glow1" cx="20%" cy="15%" r="60%">
+      <stop offset="0%" stop-color="#00D4FF" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#00D4FF" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow2" cx="85%" cy="85%" r="55%">
+      <stop offset="0%" stop-color="#7F5AF0" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#7F5AF0" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#g)" />
+  <rect width="800" height="600" fill="url(#glow1)" />
+  <rect width="800" height="600" fill="url(#glow2)" />
+  <circle cx="426.1" cy="318.2" r="1.6" fill="#ffffff" opacity="0.12" /><circle cx="192.6" cy="246.5" r="1.2" fill="#ffffff" opacity="0.09" /><circle cx="168.5" cy="308.9" r="1.2" fill="#ffffff" opacity="0.09" /><circle cx="796.4" cy="568.5" r="3.1" fill="#ffffff" opacity="0.18" /><circle cx="200.5" cy="227.8" r="1.2" fill="#ffffff" opacity="0.09" /><circle cx="508.6" cy="579.1" r="2.3" fill="#ffffff" opacity="0.14" /><circle cx="212.3" cy="146.6" r="1.1" fill="#ffffff" opacity="0.09" /><circle cx="512.0" cy="51.3" r="1.1" fill="#ffffff" opacity="0.14" /><circle cx="271.8" cy="594.3" r="1.7" fill="#ffffff" opacity="0.10" /><circle cx="108.9" cy="325.3" r="1.2" fill="#ffffff" opacity="0.08" /><circle cx="453.2" cy="511.2" r="2.1" fill="#ffffff" opacity="0.13" /><circle cx="589.7" cy="313.0" r="1.8" fill="#ffffff" opacity="0.15" /><circle cx="339.3" cy="24.6" r="1.0" fill="#ffffff" opacity="0.11" /><circle cx="467.6" cy="138.5" r="1.3" fill="#ffffff" opacity="0.13" /><circle cx="554.2" cy="396.1" r="2.0" fill="#ffffff" opacity="0.14" /><circle cx="733.3" cy="544.4" r="2.8" fill="#ffffff" opacity="0.17" /><circle cx="691.6" cy="287.9" r="1.9" fill="#ffffff" opacity="0.16" /><circle cx="689.1" cy="551.4" r="2.7" fill="#ffffff" opacity="0.16" /><circle cx="543.7" cy="221.8" r="1.6" fill="#ffffff" opacity="0.14" /><circle cx="638.4" cy="44.7" r="1.1" fill="#ffffff" opacity="0.16" /><circle cx="537.6" cy="560.3" r="2.4" fill="#ffffff" opacity="0.14" /><circle cx="95.7" cy="194.2" r="1.1" fill="#ffffff" opacity="0.07" />
+  <rect x="0" y="0" width="800" height="600" fill="none" stroke="#ffffff" stroke-opacity="0.06" />
+  <text x="400" y="288" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">Cross-Platform HRIS</text>
+  <text x="400" y="326" font-family="Arial, sans-serif" font-size="16" fill="#33F3FF" text-anchor="middle" dominant-baseline="middle" letter-spacing="1">REACT NATIVE · TYPESCRIPT</text>
+</svg>

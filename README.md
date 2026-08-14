@@ -1,36 +1,67 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Charles Vincent Areola — Portfolio
 
-## Getting Started
+A futuristic, animation-driven personal portfolio built with Next.js 16 (App Router), TypeScript, Tailwind CSS v4, Framer Motion, GSAP-style scroll reveals, and a React Three Fiber tech-stack visualization.
 
-First, run the development server:
+## Getting started
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Editing content
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Everything content-related lives in **`src/content/*.ts`** — no database, no CMS. Edit these files directly and the site updates:
 
-## Learn More
+| File | Section |
+|---|---|
+| `profile.ts` | Hero copy, bio, vision/mission, availability, stats |
+| `skills.ts` | Skills tab categories + percentages |
+| `projects.ts` | Featured project case studies |
+| `experience.ts` | Timeline (internship, capstone, competitions) |
+| `education.ts` | Degrees, capstone summary, coursework |
+| `certificates.ts` | Scholarships / awards / competition entries |
+| `services.ts` | Services grid |
+| `testimonials.ts` | Testimonial carousel |
+| `achievements.ts` | Animated stat counters |
+| `socials.ts` | Social links + GitHub username used by the live GitHub widget |
+| `tech-cloud.ts` | Items in the 3D tech-stack sphere |
+| `content/blog/*.mdx` | Blog posts (frontmatter: `title`, `excerpt`, `date`, `category`, `cover`) |
 
-To learn more about Next.js, take a look at the following resources:
+### What's still a placeholder
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Search the codebase for `isPlaceholder: true` / `[PLACEHOLDER]` to find everything that needs real content before launch:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- **Headshot photo** — replace `public/avatar-placeholder.svg`, then update `avatarUrl` in `profile.ts`.
+- **Résumé PDF** — `public/resume.pdf` already contains your real résumé; replace it if it changes.
+- **Social links** — `GitHub`, `LinkedIn`, `Facebook`, `Instagram`, `X` in `src/content/socials.ts` are placeholder URLs (only Email is real). Update `githubUsername` too — it drives the live contribution graph and latest-repos widget.
+- **Third project card** and **all testimonials** are explicitly marked as placeholders.
+- **Relevant coursework** list in `education.ts` was inferred, not sourced from your résumé — adjust as needed.
 
-## Deploy on Vercel
+## Contact form email delivery
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+The contact form POSTs to `app/api/contact/route.ts`, which validates with Zod and sends mail via [Resend](https://resend.com). Without an API key the form still validates and responds successfully (202), it just doesn't deliver — you'll see a console warning. To enable real delivery:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. Create a Resend account and API key.
+2. Copy `.env.example` to `.env.local` and set `RESEND_API_KEY`.
+3. Verify a sending domain in Resend (or keep the `onboarding@resend.dev` sender for testing) and update the `from` address in `route.ts` if needed.
+
+## Deferred / Phase 2
+
+These were intentionally left out of this build (see project plan) since each needs its own service and setup:
+
+- AI chatbot
+- Database-backed admin panel / CMS
+- Visitor analytics dashboard
+- Calendar booking integration
+- Real newsletter backend
+
+## Tech stack
+
+Next.js 16 · React 19 · TypeScript · Tailwind CSS v4 · Framer Motion · React Three Fiber / drei · Radix UI primitives · react-hook-form + Zod · next-mdx-remote · next-themes · Resend
+
+## Deploying
+
+Deploy-ready for [Vercel](https://vercel.com/new). Set `RESEND_API_KEY` as an environment variable in your Vercel project settings once you're ready for the contact form to deliver mail.

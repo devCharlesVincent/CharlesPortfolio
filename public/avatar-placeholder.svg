@@ -1,0 +1,18 @@
+<svg width="480" height="480" viewBox="0 0 480 480" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111111" />
+      <stop offset="100%" stop-color="#050505" />
+    </linearGradient>
+    <linearGradient id="ring" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00D4FF" />
+      <stop offset="55%" stop-color="#7F5AF0" />
+      <stop offset="100%" stop-color="#33F3FF" />
+    </linearGradient>
+  </defs>
+  <rect width="480" height="480" rx="48" fill="url(#bg)" />
+  <circle cx="240" cy="240" r="200" fill="none" stroke="url(#ring)" stroke-width="2" stroke-dasharray="6 10" opacity="0.55" />
+  <circle cx="240" cy="190" r="72" fill="none" stroke="url(#ring)" stroke-width="3" />
+  <path d="M 120 400 C 120 300 360 300 360 400" fill="none" stroke="url(#ring)" stroke-width="3" />
+  <text x="240" y="450" font-family="Arial, sans-serif" font-size="15" fill="#7a7a7a" text-anchor="middle" letter-spacing="2">PHOTO PLACEHOLDER</text>
+</svg>

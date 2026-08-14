@@ -1,0 +1,26 @@
+---
+title: "Designing Offline-First Sync in Flutter with Firebase"
+excerpt: "Notes from building Risk-Ponder's reporting flow for areas with unreliable connectivity — queueing, retry logic, and keeping Firestore rules honest."
+date: "2026-06-02"
+category: "Mobile"
+cover: "/blog/offline-first.svg"
+---
+
+One of the hardest constraints on **Risk-Ponder** wasn't the UI — it was the network. Municipal responders in Tayug often work in areas with patchy connectivity, and an emergency reporting app that silently drops a report the moment signal dips is worse than useless.
+
+## The problem
+
+Citizens needed to submit incident reports — photo, geolocation, description — reliably, even mid-tunnel or in a dead zone. Losing a report, or worse, submitting it twice, wasn't acceptable.
+
+## The approach
+
+1. **Local-first writes.** Every report is written to a local queue immediately, so the UI never blocks on network state.
+2. **Background sync with retry.** A background worker attempts to flush the queue whenever connectivity returns, with exponential backoff on failure.
+3. **Idempotent submission.** Each report gets a client-generated UUID before it ever touches the network, so a retried submission can't create a duplicate incident.
+4. **Firestore rules as the real security boundary.** Role-based access (citizen vs. responder) is enforced server-side in Firestore rules, not just hidden in the UI.
+
+## What I'd do differently
+
+Given more time, I'd add a visible sync-status indicator per report so users can see exactly what's queued versus confirmed — right now that state is inferred rather than explicit, which makes debugging harder than it needs to be.
+
+This pattern generalizes well beyond emergency reporting: any mobile app serving users with inconsistent connectivity benefits from treating "offline" as the default case, not the edge case.

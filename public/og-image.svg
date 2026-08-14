@@ -1,0 +1,25 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%" gradientTransform="rotate(120)">
+      <stop offset="0%" stop-color="#050505" />
+      <stop offset="45%" stop-color="#111027" />
+      <stop offset="75%" stop-color="#1c1030" />
+      <stop offset="100%" stop-color="#0a0a12" />
+    </linearGradient>
+    <radialGradient id="glow1" cx="20%" cy="15%" r="60%">
+      <stop offset="0%" stop-color="#00D4FF" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#00D4FF" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow2" cx="85%" cy="85%" r="55%">
+      <stop offset="0%" stop-color="#7F5AF0" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#7F5AF0" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#g)" />
+  <rect width="1200" height="630" fill="url(#glow1)" />
+  <rect width="1200" height="630" fill="url(#glow2)" />
+  <circle cx="0.0" cy="0.0" r="1.0" fill="#ffffff" opacity="0.06" /><circle cx="1106.0" cy="234.8" r="1.8" fill="#ffffff" opacity="0.17" /><circle cx="68.7" cy="573.8" r="1.1" fill="#ffffff" opacity="0.07" /><circle cx="669.9" cy="521.9" r="2.0" fill="#ffffff" opacity="0.13" /><circle cx="448.5" cy="219.6" r="1.3" fill="#ffffff" opacity="0.10" /><circle cx="544.2" cy="492.1" r="1.8" fill="#ffffff" opacity="0.11" /><circle cx="751.3" cy="292.0" r="1.6" fill="#ffffff" opacity="0.14" /><circle cx="198.7" cy="51.8" r="1.0" fill="#ffffff" opacity="0.08" /><circle cx="805.1" cy="490.0" r="2.1" fill="#ffffff" opacity="0.14" /><circle cx="552.5" cy="253.8" r="1.4" fill="#ffffff" opacity="0.12" /><circle cx="34.2" cy="134.1" r="1.0" fill="#ffffff" opacity="0.06" /><circle cx="214.6" cy="582.8" r="1.4" fill="#ffffff" opacity="0.08" /><circle cx="985.1" cy="73.4" r="1.2" fill="#ffffff" opacity="0.16" /><circle cx="5.8" cy="486.8" r="1.0" fill="#ffffff" opacity="0.06" /><circle cx="220.8" cy="367.1" r="1.2" fill="#ffffff" opacity="0.08" /><circle cx="530.2" cy="142.2" r="1.2" fill="#ffffff" opacity="0.11" /><circle cx="1112.3" cy="269.9" r="1.9" fill="#ffffff" opacity="0.17" /><circle cx="521.0" cy="426.2" r="1.6" fill="#ffffff" opacity="0.11" /><circle cx="773.0" cy="483.6" r="2.1" fill="#ffffff" opacity="0.14" /><circle cx="387.2" cy="216.2" r="1.2" fill="#ffffff" opacity="0.10" /><circle cx="912.5" cy="293.8" r="1.8" fill="#ffffff" opacity="0.15" /><circle cx="667.2" cy="531.3" r="2.0" fill="#ffffff" opacity="0.13" />
+  <rect x="0" y="0" width="1200" height="630" fill="none" stroke="#ffffff" stroke-opacity="0.06" />
+  <text x="600" y="303" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">Charles Vincent Areola</text>
+  <text x="600" y="341" font-family="Arial, sans-serif" font-size="16" fill="#33F3FF" text-anchor="middle" dominant-baseline="middle" letter-spacing="1">BS INFORMATION TECHNOLOGY GRADUATE · FULL STACK DEVELOPER</text>
+</svg>
